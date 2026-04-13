@@ -1,0 +1,22 @@
+bcrypt
+cryptography
+fastapi
+psycopg2-binary
+python-jose
+python-multipart
+sqlalchemy
+uvicorn
+passlib==1.7.4
+pytest
+httpx
+pytest-asyncio
+aiofiles
+jinja2
+langchain
+python-dotenv
+google-generativeai
+langchain-google-genai
+markdown
+bs4
+alembic
+#migration alembic init alembic
